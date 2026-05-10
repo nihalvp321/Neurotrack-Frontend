@@ -1,0 +1,5 @@
+package com.neurotrack.diagnostic
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()
