@@ -209,7 +209,7 @@ The mobile application communicates with:
 ## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/neurotrack-frontend.git
+git clone https://github.com/nihalvp321/Neurotrack-Frontend.git
 cd neurotrack-frontend
 ```
 
